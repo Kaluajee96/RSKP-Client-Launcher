@@ -1,0 +1,10 @@
+{
+  "name":"rskp-client-launcher",
+  "version":"0.1.0",
+  "description":"RSKP Client - Minecraft Java launcher",
+  "main":"main.js",
+  "scripts":{"start":"electron .","dist":"electron-builder"},
+  "dependencies":{"minecraft-launcher-core":"^3.18.2"},
+  "devDependencies":{"electron":"^34.0.0","electron-builder":"^25.1.8"},
+  "build":{"appId":"com.rskp.client","productName":"RSKP Client","directories":{"output":"release"},"win":{"target":"nsis"}}
+}
