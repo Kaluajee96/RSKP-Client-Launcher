@@ -1,0 +1,2 @@
+const {contextBridge,ipcRenderer}=require("electron");
+contextBridge.exposeInMainWorld("rskp",{download:()=>ipcRenderer.invoke("official-download"),launch:s=>ipcRenderer.invoke("launch-java",s),onLog:fn=>ipcRenderer.on("log",(_e,line)=>fn(line))});
